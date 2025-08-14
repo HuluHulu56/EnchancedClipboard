@@ -1,0 +1,8 @@
+[package]
+name = "clipboard_manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arboard = "3.2"
+rdev = "0.5"
