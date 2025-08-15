@@ -1,7 +1,8 @@
 [package]
 name = "clipboard_manager"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 
 [dependencies]
 rdev = { version = "0.5.3", features = ["unstable_grab"] }
+arboard = "3"
