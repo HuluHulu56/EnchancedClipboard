@@ -93,4 +93,4 @@ Crates:
 Global hooks can require elevated privileges in some locked‑down environments; normally not needed on a standard Windows desktop session.
 
 ## Appendix
-Give it a star because literally why not :P Also feel free to reach out with any idea/suggestions on my discord @rehubl
+Give it a star because literally why not :P Also feel free to reach out with any idea/suggestions on my discord @HuluHulu56
